@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Media Verifier</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>AI Media Verifier</h1>
+        <p>Upload an image or video to analyze metadata and editing signals.</p>
+      </header>
+
+      <section class="uploader">
+        <div id="dropzone" class="dropzone">
+          <p>Drag & drop a file here, or click to choose</p>
+          <input id="file-input" type="file" accept="image/*,video/*" />
+        </div>
+        <button id="analyze-btn" disabled>Analyze</button>
+        <div id="status" class="status"></div>
+      </section>
+
+      <section id="preview" class="preview hidden"></section>
+
+      <section id="result" class="result hidden">
+        <h2>Result</h2>
+        <pre id="result-json"></pre>
+      </section>
+    </div>
+
+    <script src="/script.js"></script>
+  </body>
+  </html>
+
+
